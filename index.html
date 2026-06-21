@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Escalas menores en Guitarra | Musicala</title>
+  <meta name="description" content="Guía interactiva de Musicala para entender, ver y practicar las escalas menores en guitarra: teoría, notas, tablatura, diapasón, partitura y ejercicios." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="light">
+  <div class="app-shell">
+
+    <!-- ===== HEADER / MARCA ===== -->
+    <header class="hero">
+      <nav class="topbar">
+        <a class="brand" href="#top" aria-label="Musicala">
+          <img src="logo.png" alt="Musicala" class="brand-logo" />
+        </a>
+        <button id="themeBtn" class="ghost-btn" aria-label="Cambiar tema">☀️ Modo</button>
+      </nav>
+
+      <div id="top" class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Guitarra · Recurso pedagógico</p>
+          <h1>Escalas menores en guitarra</h1>
+          <p class="lead">
+            Entiende qué son las escalas menores, escúchalas en tu cabeza y tócalas en el mástil.
+            Una sola herramienta reúne la teoría, las notas, la tablatura, el diapasón, la partitura
+            y los ejercicios para que aprendas con claridad.
+          </p>
+          <div class="hero-actions">
+            <a href="#teoria" class="primary-btn">Empezar por la teoría</a>
+            <a href="#estudio" class="secondary-btn">Ir al laboratorio</a>
+          </div>
+        </div>
+
+        <aside class="hero-card">
+          <span class="chip">Escala actual</span>
+          <h2 id="heroScaleName">La menor natural</h2>
+          <p class="hero-formula" id="heroFormula">1 · 2 · ♭3 · 4 · 5 · ♭6 · ♭7</p>
+          <p class="mini-label-top"><i class="root-dot"></i> Dónde está la tónica en el mástil</p>
+          <div class="mini-fret" id="miniFret"></div>
+          <p class="hero-card-foot">Cada línea es una cuerda; los puntos marcan la tónica a lo largo del diapasón.</p>
+        </aside>
+      </div>
+    </header>
+
+    <!-- ===== ¿QUÉ SON LAS ESCALAS MENORES? ===== -->
+    <section id="teoria" class="theory-block">
+      <div class="section-title">
+        <span class="kicker">Antes de tocar</span>
+        <h2>¿Qué son las escalas menores?</h2>
+      </div>
+
+      <div class="theory-grid">
+        <article class="info-card">
+          <h3>Una escala es un orden de sonidos</h3>
+          <p>
+            Una <strong>escala</strong> es un conjunto de notas ordenadas por altura, desde una nota
+            base (la <strong>tónica</strong>) hasta su repetición una octava más arriba. Las notas no
+            se eligen al azar: siguen un patrón fijo de <em>distancias</em> llamadas
+            <strong>tonos (T)</strong> y <strong>semitonos (S)</strong>. En la guitarra, un semitono
+            es un traste y un tono son dos trastes.
+          </p>
+        </article>
+
+        <article class="info-card">
+          <h3>¿Por qué "menor"?</h3>
+          <p>
+            Lo que hace que una escala suene <strong>menor</strong> es su tercer grado: la
+            <strong>tercera menor (♭3)</strong>, que está a tono y medio de la tónica. Esa nota le da
+            ese carácter más <em>melancólico, profundo o introspectivo</em>, en contraste con la
+            escala mayor, que suena más brillante y alegre.
+          </p>
+        </article>
+
+        <article class="info-card highlight">
+          <h3>La relativa menor: la sexta de la escala mayor</h3>
+          <p>
+            Cada <strong>escala mayor</strong> esconde una escala menor: su <strong>relativa menor</strong>.
+            Se obtiene empezando a tocar la escala mayor desde su <strong>sexto grado (6)</strong>. Por
+            eso ambas comparten exactamente las mismas notas y la misma armadura, pero suenan distinto
+            porque cambia la tónica.
+          </p>
+          <p>
+            <strong>Ejemplo:</strong> la escala de <strong>Do mayor</strong> (Do · Re · Mi · Fa · Sol · La · Si),
+            si empiezas desde su 6.º grado, <strong>La</strong>, te da <strong>La menor natural</strong>
+            (La · Si · Do · Re · Mi · Fa · Sol). Por eso <em>La menor es la relativa menor de Do mayor</em>.
+            Truco: la relativa menor siempre está <strong>una tercera menor por debajo</strong> (tres
+            semitonos) de la mayor.
+          </p>
+        </article>
+
+        <article class="info-card">
+          <h3>La fórmula de la menor natural</h3>
+          <p>
+            La escala menor natural se construye con esta secuencia de distancias desde la tónica:
+          </p>
+          <p class="steps-line">T · S · T · T · S · T · T</p>
+          <p>
+            Sus grados son <strong>1 · 2 · ♭3 · 4 · 5 · ♭6 · ♭7</strong>. A partir de ella nacen
+            otras escalas menores (armónica, melódica, pentatónica, blues y los modos dóricos y
+            frigios) cambiando solo algunas notas.
+          </p>
+        </article>
+
+        <article class="info-card">
+          <h3>¿Para qué sirven?</h3>
+          <p>
+            Las escalas menores son la base para <strong>improvisar solos</strong>, crear
+            <strong>melodías</strong>, entender los <strong>acordes</strong> de una canción y
+            desarrollar el <strong>oído</strong>. La mayoría de la música en rock, pop, blues, metal,
+            jazz y música latina se apoya en ellas.
+          </p>
+        </article>
+
+        <article class="info-card">
+          <h3>Cómo leer los grados</h3>
+          <p>
+            El número indica la posición de la nota en la escala; el símbolo <strong>♭</strong>
+            (bemol) significa que esa nota baja un semitono respecto a la escala mayor. Por ejemplo,
+            <strong>♭3</strong> es la tercera menor que da el color "menor".
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== LABORATORIO INTERACTIVO ===== -->
+    <main id="estudio">
+      <div class="section-title">
+        <span class="kicker">Laboratorio interactivo</span>
+        <h2>Explora cualquier escala menor</h2>
+        <p class="section-sub">Elige una tonalidad y un tipo de escala. Todo lo de abajo se actualiza al instante.</p>
+      </div>
+
+      <section class="control-panel">
+        <div class="field">
+          <label for="rootSelect">Tonalidad (nota base)</label>
+          <select id="rootSelect"></select>
+        </div>
+        <div class="field">
+          <label for="scaleSelect">Tipo de escala menor</label>
+          <select id="scaleSelect"></select>
+        </div>
+        <div class="field">
+          <label for="nameMode">Nombre de las notas</label>
+          <select id="nameMode">
+            <option value="latin">Latina: Do Re Mi</option>
+            <option value="abc">Cifrado: A B C</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="notationMode">Notación numérica</label>
+          <select id="notationMode">
+            <option value="stringfret">Cuerda + traste: 65, 67</option>
+            <option value="dash">Cuerda-traste: 6-5, 6-7</option>
+            <option value="degree">Grados: 1, 2, ♭3</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="positionSelect">Posición en el mástil</label>
+          <select id="positionSelect"></select>
+        </div>
+        <div class="field">
+          <label for="recorridoSelect">Recorrido</label>
+          <select id="recorridoSelect">
+            <option value="1oct">1 octava (tónica → tónica)</option>
+            <option value="2oct">2 octavas (tónica → tónica)</option>
+            <option value="box">Todas las notas de la posición</option>
+          </select>
+        </div>
+        <button class="surprise-btn" id="randomBtn" type="button">🎲 Escala sorpresa</button>
+      </section>
+
+      <section class="cards-grid">
+        <article class="card theory-card">
+          <div class="card-head">
+            <span class="card-num">01</span>
+            <h3>Teoría de esta escala</h3>
+          </div>
+          <h2 id="scaleTitle"></h2>
+          <p id="scaleDescription"></p>
+          <p id="relativeNote" class="relative-note"></p>
+          <p class="micro-label">Fórmula por grados</p>
+          <div class="formula-row" id="formulaRow"></div>
+          <p class="micro-label">Distancias (tonos y semitonos)</p>
+          <div class="interval-row" id="intervalRow"></div>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <span class="card-num">02</span>
+            <h3>Notas de la escala</h3>
+          </div>
+          <div id="notesList" class="note-pills"></div>
+          <p class="hint">Estas son las notas reales en la tonalidad elegida. La primera (resaltada) es la tónica. Cambia entre cifrado (A B C) y notación latina (Do Re Mi) en el panel.</p>
+        </article>
+
+        <article class="card wide">
+          <div class="card-head">
+            <span class="card-num">03</span>
+            <h3>Tablatura</h3>
+          </div>
+          <pre id="tabOutput" class="tab-box"></pre>
+          <p class="hint">Muestra el recorrido elegido (1 octava, 2 octavas o toda la posición) en la posición seleccionada. Cada línea es una cuerda (la más aguda arriba) y los números son los trastes, leídos de izquierda a derecha.</p>
+        </article>
+
+        <article class="card wide">
+          <div class="card-head">
+            <span class="card-num">04</span>
+            <h3>Notación numérica</h3>
+          </div>
+          <div id="numericOutput" class="numeric-box"></div>
+          <p class="hint" id="numericHint"></p>
+        </article>
+      </section>
+
+      <section class="visual-section">
+        <article class="card full">
+          <div class="card-head">
+            <span class="card-num">05</span>
+            <h3>Mapa del diapasón</h3>
+            <div class="head-control">
+              <label for="mapView">Vista</label>
+              <select id="mapView">
+                <option value="recorrido">Solo el recorrido elegido</option>
+                <option value="full">Mapa completo (toda la escala)</option>
+              </select>
+            </div>
+          </div>
+          <p class="card-intro">El <strong>mapa</strong> del diapasón te ayuda a <strong>ubicarte</strong>: muestra
+          en qué cuerdas y trastes vive cada nota de la escala. Así dejas de tocar “a ciegas” y entiendes el
+          terreno completo. Usa el <strong>mapa completo</strong> para ver el panorama, o elige
+          <strong>una posición</strong> (1.ª, 2.ª, 3.ª…) en el panel para concentrarte en una zona y recorrer
+          toda la escala por el mástil.</p>
+          <div class="legend">
+            <span><i class="root-dot"></i> Tónica</span>
+            <span><i class="scale-dot"></i> Nota de la escala</span>
+          </div>
+          <div class="fretboard-wrap">
+            <div id="fretboard" class="fretboard"></div>
+          </div>
+          <p class="hint" id="fretHint"></p>
+        </article>
+
+        <article class="card full">
+          <div class="card-head">
+            <span class="card-num">06</span>
+            <h3>Partitura</h3>
+          </div>
+          <div class="score-wrap">
+            <svg id="scoreSvg" viewBox="0 0 980 230" role="img" aria-label="Partitura de la escala"></svg>
+          </div>
+          <p class="hint">Muestra el mismo recorrido de la tablatura y la notación numérica, en clave de sol y con cada nota en su posición real del pentagrama.</p>
+        </article>
+      </section>
+
+      <section class="practice-section card full">
+        <div class="card-head">
+          <span class="card-num">07</span>
+          <h3>Ejercicios de práctica</h3>
+        </div>
+        <div class="practice-grid" id="practiceGrid"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <img src="logo.png" alt="Musicala" class="footer-logo" />
+      <p>Recurso pedagógico de <strong>Musicala</strong> · Escalas menores en guitarra</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
